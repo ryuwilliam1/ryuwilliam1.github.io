@@ -242,6 +242,16 @@ footer nav a:hover{color:var(--gold2)}
 @media(max-width:700px){.reels{grid-template-columns:1fr}.reel{min-height:320px}.strip-track img{width:230px;height:150px}.igfeed{grid-template-columns:repeat(2,1fr)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.strip-track{animation:none;flex-wrap:wrap;width:auto}.hero-bg .slide img{animation:none}}
 </style>
+<style>
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.vidhead{text-align:center;font-family:'Oswald',sans-serif;font-size:clamp(20px,3vw,28px);letter-spacing:.04em;margin:34px 0 6px;color:#fff}
+.vidrow{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin:14px 0 6px}
+.vidcard{margin:0;width:min(330px,92vw)}
+.vidcard video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
+.vidcard iframe{width:100%;height:585px;border:0;border-radius:14px;background:#fff;display:block}
+.vidcard figcaption{text-align:center;color:var(--muted);font-size:13px;margin-top:8px;line-height:1.5}
+@media(max-width:600px){.vidcard iframe{height:520px}}
+</style>
 </head>
 <body>
 
@@ -270,9 +280,7 @@ footer nav a:hover{color:var(--gold2)}
   <div class="hero">
     <div class="hero-bg" aria-hidden="true">
       <div class="slide on"><img src="img-2170cfd27e.jpg" alt="" fetchpriority="high"></div>
-      <div class="slide"><img src="img-a05ce4cadd.jpg" alt=""></div>
-      <div class="slide"><img src="img-0ded187da2.jpg" alt=""></div>
-      <div class="slide"><img src="img-4e4dd71b12.webp" alt=""></div>
+      <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="img-2170cfd27e.jpg" aria-hidden="true"><source src="video-campeao.mp4" type="video/mp4"></video>
     </div>
     <div class="hero-in">
       <span class="hero-tag"><i></i> Premium Detailing · Sydney</span>
@@ -475,6 +483,21 @@ footer nav a:hover{color:var(--gold2)}
             <div class="ig">Watch on Instagram ↗</div>
           </div>
         </a>
+      </div>
+      <div class="vidhead">Watch it playing — right here</div>
+      <div class="vidrow">
+        <figure class="vidcard">
+          <video controls playsinline preload="metadata" poster="img-2170cfd27e.jpg"><source src="video-campeao.mp4" type="video/mp4"></video>
+          <figcaption>Our champion polishing video — the before &amp; after everyone watches</figcaption>
+        </figure>
+        <figure class="vidcard">
+          <iframe src="https://www.instagram.com/reel/DhJaw7UyvIf/embed" loading="lazy" allowtransparency="true" frameborder="0" scrolling="no" title="Instagram reel — Full Detail Mitsubishi Outlander"></iframe>
+          <figcaption>Full Detail — Mitsubishi Outlander, on Instagram</figcaption>
+        </figure>
+        <figure class="vidcard">
+          <iframe src="https://www.instagram.com/reel/DhGw9QfSMSA/embed" loading="lazy" allowtransparency="true" frameborder="0" scrolling="no" title="Instagram reel — Headlight Restoration"></iframe>
+          <figcaption>Headlight Restoration, on Instagram</figcaption>
+        </figure>
       </div>
       <!-- Feed grid: structured like the live Instagram feed — each tile opens the profile/post on Instagram, and new posts slot into this grid in the connected version -->
       <div class="igfeed" aria-label="Latest posts from Instagram @wilautodetailing">
